@@ -1,0 +1,253 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Letter For My Baby 💌</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #fce4ec, #f8bbd0, #fce4ec);
+  font-family: Georgia, serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow-x: hidden;
+  padding: 20px;
+}
+
+.container {
+  text-align: center;
+  width: 100%;
+  max-width: 500px;
+}
+
+h1 {
+  color: #a83e62;
+  margin-bottom: 35px;
+  font-size: 27px;
+}
+
+.envelope {
+  position: relative;
+  width: 280px;
+  height: 180px;
+  background: #e88ba9;
+  margin: 50px auto;
+  cursor: pointer;
+  border-radius: 5px;
+  box-shadow: 0 12px 30px #ad557655;
+}
+
+.envelope:before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  border-left: 140px solid transparent;
+  border-right: 140px solid transparent;
+  border-top: 105px solid #f5b4c9;
+  transform-origin: top;
+  transition: transform .8s;
+  z-index: 4;
+}
+
+.envelope.open:before {
+  transform: rotateX(180deg);
+}
+
+.flap {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  border-left: 140px solid transparent;
+  border-right: 140px solid transparent;
+  border-bottom: 100px solid #d96f93;
+  z-index: 3;
+}
+
+.seal {
+  position: absolute;
+  top: 75px;
+  left: 115px;
+  width: 50px;
+  height: 50px;
+  background: #b52e57;
+  border-radius: 50%;
+  color: white;
+  display: grid;
+  place-items: center;
+  z-index: 5;
+  font-size: 24px;
+}
+
+.letter {
+  display: none;
+  background: #fffaf5;
+  color: #65414b;
+  padding: 35px 25px;
+  border-radius: 12px;
+  line-height: 1.8;
+  box-shadow: 0 10px 35px #9d526044;
+  animation: appear 1s ease;
+  text-align: left;
+}
+
+.letter h2 {
+  color: #b84d70;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.letter p {
+  margin-bottom: 15px;
+}
+
+.letter img {
+  width: 100%;
+  border-radius: 10px;
+  margin: 15px 0;
+}
+
+button {
+  background: #b84d70;
+  border: none;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 15px;
+  margin-top: 15px;
+}
+
+button:hover {
+  background: #943553;
+}
+
+.hint {
+  color: #a83e62;
+  font-size: 14px;
+}
+
+.hearts {
+  position: fixed;
+  color: #d65c85;
+  animation: float 5s linear infinite;
+  pointer-events: none;
+}
+
+@keyframes float {
+  from { transform: translateY(100vh); opacity: 0; }
+  to { transform: translateY(-10vh); opacity: 1; }
+}
+
+@keyframes appear {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Bebu has something for you ♡</h1>
+
+<div class="envelope" id="envelope" onclick="openLetter()">
+  <div class="seal">♥</div>
+  <div class="flap"></div>
+</div>
+
+<p class="hint" id="hint">Open me, Baby! 💌</p>
+
+<div class="letter" id="letter">
+  <h2>For My Baby ♡</h2>
+
+  <p>My dearest Cassandra Nicole Q. Miong,</p>
+
+  <p>
+    Ho po sa aking baby d'yan hihi!! I would like to greet you
+    the happiest, happiest Christmas Day!!!
+  </p>
+
+  <p>
+    Ayonch, u know me damn well hehe. U know how to get me,
+    kaw ha, kaw ha!! Kidding aside, I am beyond grateful.
+    It is such a blessing to have you, and I would like to
+    commend your patience with me hehe. Eto ang regalong
+    ulala kasi isipin mo 'yon, bebu, u have Gemis na may
+    kulit ng 1000 na bata pero nababy mo pa rin hihi!!
+  </p>
+
+  <p>
+    This Christmas, bebu, sana ay mapaligaya kita. Yun naman
+    ang golden rule e, ang happy-happy ang bebu q, and sana
+    ay sumaya ka sa aking mga ka-emehan sa bohai HAHAHAHAHA
+    lam mo yan.
+  </p>
+
+  <p>
+    And also, of course, to celebrate Christmas with our
+    loved ones. Balaner balance pa rin ang goal hihi.
+    I wish my baby to have a happy and peaceful Christmas.
+    Pag ayan hindi natupad, kukuhain q ang aking bebu dyan.
+  </p>
+
+  <p>
+    Ikaw na ang maaalala ko every Pasko dahil sa mga
+    side quest side quest natin hihi. Talagaang iba
+    ang spark ng mga hanap when I'm with you.
+  </p>
+
+  <p>
+    A non-celebrative (meron bang term na ito) na to ay
+    nagiging celebrative with u hehe. I am so so so happy
+    to have you kahit ikaw lang at ako, basta masaya
+    at maginhawa hihi.
+  </p>
+
+  <p>
+    Mahal na mahal kita palagi!!
+  </p>
+
+  <p>
+    Yours, always,<br>
+    Gemis ♡
+  </p>
+
+</div>
+
+</div>
+
+<script>
+function openLetter() {
+  document.getElementById("envelope").style.display = "none";
+  document.getElementById("hint").style.display = "none";
+  document.getElementById("letter").style.display = "block";
+}
+
+function createHeart() {
+  const heart = document.createElement("div");
+  heart.className = "hearts";
+  heart.innerHTML = "♥";
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.fontSize = (12 + Math.random() * 20) + "px";
+  heart.style.animationDuration = (3 + Math.random() * 4) + "s";
+  document.body.appendChild(heart);
+  setTimeout(() => heart.remove(), 7000);
+}
+
+setInterval(createHeart, 500);
+</script>
+
+</body>
+</html>
